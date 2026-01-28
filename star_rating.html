@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="utf-8">
+ <link rel="stylesheet" href="./sources/styles.css">
+</head>
+<body>
+<main>
+<form onchange="voting();" >
+<fieldset>
+<legend>Оцените в звёздах, от одной до пяти</legend>
+<div class="rating">
+<div class="stars">
+  <label for="one-star" class="enabled" >★</label>
+  <label for="two-stars" class="enabled" >★</label>
+  <label for="three-stars" class="enabled" >★</label>
+  <label for="four-stars" class="enabled" >★</label>
+  <label for="five-stars" class="enabled" >★</label>
+</div>
+<output id="output" title="Текущий рейтинг по оценкам других посетителей" >3.5</output>
+</div>
+<div class="iceberg-bottom" >
+<input type="radio" id="one-star" value="1" name="star-rating" />
+<input type="radio" id="two-stars" value="2" name="star-rating" />
+<input type="radio" id="three-stars" value="3" name="star-rating" />
+<input type="radio" id="four-stars" value="4" name="star-rating" />
+<input type="radio" id="five-stars" value="5" name="star-rating" />
+</div>
+</fieldset>
+</form>
+</main>
+
+<script src="./sources/index.js"></script>
+</body>
+</html>
